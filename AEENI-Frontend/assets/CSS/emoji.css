@@ -1,0 +1,20 @@
+.user-emoji {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    background-color: #f43f5e;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+
+/* Hover animation */
+
+.user-emoji:hover {
+    transform: scale(1.2) rotate(10deg);
+    background-color: #f87171;
+    box-shadow: 0 0 12px rgba(244, 63, 94, 0.7);
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AEENI - Cours préparatoires ENI</title>
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+    <header>
+        <h1>AEENI -Association des Etudiant de l'ENI</h1>
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#a-propos">à propos</a>
+            <a href="#cours">Cours</a>
+            <a href="#inscription">Inscription</a>
+            <a href="#paiement">Paiement</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="accueil">
+        <h2>Bienvenue à 'AEENI</h2>
+        <p>Préparez-vous au concours ENI avec des cours encadrés par les étudiant de l'ENI</p>
+    </section>
+
+    <section id="a-propos">
+        <h2>À propos</h2>
+        <p>L'Association des Étudiants de l'ENI (AEENI) propose un accompagnement pédagogique aux futurs candidats au concours ENI. Les cours sont assurés par des étudiants sortants, motivés à transmettre leur expérience et leur méthodologie de réussite.</p>
+    </section>
+
+    <section id="cours">
+        <h2>Cours proposés</h2>
+        <ul>
+            <li>Mathématiques générales</li>
+            <li>Logique et raisonnement</li>
+            <li>Langue française</li>
+            <li>Tests psychotechniques</li>
+        </ul>
+        <p><strong>Lieu :</strong> Université de Fianarantsoa, Tanambao<br>
+            <strong>Durée :</strong> 4 semaines, du lundi au vendredi</p>
+    </section>
+
+    <section id="inscription">
+        <h2>Inscription</h2>
+        <form id="formInscription">
+            <input type="text" id="nom" placeholder="Nom" required>
+            <input type="text" id="prenom" placeholder="Prénom" required>
+            <input type="email" id="email" placeholder="Email" required>
+            <input type="text" id="telephone" placeholder="Téléphone" required>
+            <textarea id="motivation" placeholder="Pourquoi voulez-vous suivre cette formation ?"></textarea>
+            <button type="submit">S'inscrire</button>
+        </form>
+    </section>
+
+    <section id="paiement" style="display:none">
+        <h2>Paiement</h2>
+        <form id="formPaiement">
+            <label for="operateur">Opérateur :</label>
+            <select id="operateur">
+            <option value="MVola">MVola</option>
+            <option value="Airtel">Airtel</option>
+            <option value="Orange">Orange</option>
+          </select>
+            <input type="text" id="transaction" placeholder="Numéro de transaction" required>
+            <input type="number" id="montant" value="30000" readonly>
+            <button type="submit">Valider le paiement</button>
+        </form>
+        <div id="confirmation"></div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p><strong>Email :</strong> contact@aeeni.mg</p>
+        <p><strong>Téléphone :</strong> 034 12 345 67</p>
+        <p><strong>Adresse :</strong> ENI, Université de Fianarantsoa, Tanambao</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 AEENI - Tous droits réservés.</p>
+    </footer>
+
+    <script src="assets/script.js"></script>
+
+
+</body>
+
+</html>

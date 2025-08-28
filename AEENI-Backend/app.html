@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AEENI - Cours Préparatoires ENI</title>
+    <style>
+         :root {
+            --main: #9C0A26;
+            --bg: #f4f4f4;
+            --text: #333;
+            --card: #fff;
+        }
+        
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+        }
+        
+        header {
+            background: var(--main);
+            color: white;
+            padding: 1rem;
+            text-align: center;
+            font-size: 1.5rem;
+            font-weight: bold;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            animation: drop 0.7s ease-in;
+        }
+        
+        nav {
+            background: var(--main);
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        nav button {
+            padding: 1rem;
+            border: none;
+            background: none;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        
+        nav button:hover,
+        nav button.active {
+            background-color: #7b081f;
+        }
+        
+        main {
+            max-width: 900px;
+            margin: auto;
+            padding: 1rem;
+        }
+        
+        section {
+            display: none;
+            animation: fade 0.5s ease-in;
+        }
+        
+        section.active {
+            display: block;
+        }
+        
+        h2 {
+            color: var(--main);
+            border-bottom: 2px solid var(--main);
+            padding-bottom: 0.5rem;
+        }
+        
+        form label {
+            display: block;
+            margin-top: 1rem;
+            font-weight: bold;
+        }
+        
+        form input,
+        form select {
+            width: 100%;
+            padding: 0.5rem;
+            margin-top: 0.3rem;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+        
+        .btn {
+            margin-top: 1rem;
+            background: var(--main);
+            color: white;
+            border: none;
+            padding: 0.7rem 1.5rem;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        
+        .btn:hover {
+            background: #7b081f;
+        }
+        
+        #message {
+            margin-top: 1rem;
+            font-weight: bold;
+            color: green;
+        }
+        
+        @keyframes fade {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @keyframes drop {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+            }
+            nav button {
+                text-align: left;
+                padding-left: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>AEENI - Cours Préparatoires ENI</header>
+    <nav>
+        <button class="active" data-target="accueil">Accueil</button>
+        <button data-target="apropos">À propos</button>
+        <button data-target="cours">Cours</button>
+        <button data-target="inscription">Inscription</button>
+        <button data-target="paiement">Paiement</button>
+        <button data-target="contact">Contact</button>
+
+    </nav>
+
+    <main>
+        <section id="accueil" class="active">
+            <h2>Bienvenue</h2>
+            <p>Bienvenue sur le site AEENI pour les cours préparatoires ENI.</p>
+            <button><a href="telecharger.html">Telecharger Fiche d'Inscription</a></button>
+        </section>
+
+        <section id="apropos">
+            <h2>À propos</h2>
+            <p>L'Association des Etudiants de l'ENI (AEENI) propose un accompagnement pédagogique aux futurs candidats au concours ENI.
+                <br>Les cours sont assurés par des étudiant sortants, motivés à transmettre leur expérience et leur methodoogie de réussite.</p>
+        </section>
+
+        <section id="cours">
+            <h2>Contenu des cours</h2>
+            <ul>
+                <li>Mathématiques</li>
+                <li>Logique</li>
+                <li>Langue</li>
+                <li>Test psychotechnique</li>
+            </ul>
+            <p><strong>Lieu :</strong>Universite Fianarantsoa, Tanambao <br><br>
+                <strong>Durée :</strong>4 semaine, du lundi au vendredi</p>
+        </section>
+
+        <section id="inscription">
+            <h2>Formulaire d'inscription</h2>
+            <form id="formInscription">
+                <label>Nom</label><input type="text" name="nom" required>
+                <label>Prénom</label><input type="text" name="prenom" required>
+                <label>Date de naissance</label><input type="date" name="dateNaissance" required>
+                <label>Série Bacc</label><input type="text" name="serieBacc" required>
+                <label>Date Bacc</label><input type="date" name="dateBacc" required>
+                <label>Email</label><input type="email" name="email" required>
+            </form>
+        </section>
+
+        <section id="paiement">
+            <h2>Paiement</h2>
+            <form id="formPaiement">
+                <label>Numéro Mobile</label><input type="text" name="numero" required>
+                <label>Opérateur</label>
+                <select name="operateur" required>
+          <option value="MVola">MVola</option>
+          <option value="Orange Money">Orange Money</option>
+          <option value="Airtel Money">Airtel Money</option>
+        </select>
+                <label>Montant</label><input type="text" name="montant" value="10000" readonly>
+                <button class="btn" type="button" onclick="envoyer()">Valider l'inscription</button>
+                <button class="btn" type="button" onclick="retourAccueil()">Retour</button>
+                <div id="message"></div>
+            </form>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Email : contact@aeeni.mg<br>Tél : 034 12 345 67</p>
+        </section>
+
+    </main>
+
+    <script>
+        const navs = document.querySelectorAll('nav button');
+        const secs = document.querySelectorAll('main section');
+        navs.forEach(btn => {
+            btn.addEventListener('click', () => {
+                navs.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                const id = btn.getAttribute('data-target');
+                secs.forEach(sec => sec.classList.remove('active'));
+                document.getElementById(id).classList.add('active');
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        function envoyer() {
+            const ins = document.forms['formInscription'];
+            const pay = document.forms['formPaiement'];
+            const data = {
+                nom: ins.nom.value,
+                prenom: ins.prenom.value,
+                dateNaissance: ins.dateNaissance.value,
+                serieBacc: ins.serieBacc.value,
+                dateBacc: ins.dateBacc.value,
+                email: ins.email.value,
+                numero: pay.numero.value,
+                operateur: pay.operateur.value,
+                montant: pay.montant.value
+            };
+
+            fetch('/inscription', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(data)
+                }).then(res => res.json())
+                .then(res => {
+                    document.getElementById('message').innerHTML = `<span style="color:green;">${res.message  || "Votre inscription a bien été enregistrée."}</span>`;
+                    if (res.pdf) window.open(res.pdf, '_blank');
+                })
+                .catch(() => {
+                    document.getElementById('message').textContent = 'Erreur lors de l\'inscription.';
+                });
+        }
+
+        function retourAccueil() {
+            document.querySelector('button[data-target="accueil"]').click();
+        }
+    </script>
+</body>
+
+</html>

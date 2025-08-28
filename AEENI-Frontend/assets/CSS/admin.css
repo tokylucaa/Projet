@@ -1,0 +1,169 @@
+/* Reset global */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+
+/* Background animé */
+
+body {
+    background: linear-gradient(135deg, #0f172a, #1e293b, #3b0764);
+    background-size: 300% 300%;
+    animation: bgShift 12s ease-in-out infinite alternate;
+    color: #fff;
+    line-height: 1.6;
+    padding: 2rem;
+}
+
+@keyframes bgShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+/* Titres */
+
+h1,
+h2 {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+h1 {
+    font-size: 2rem;
+    color: #a855f7;
+    font-weight: 700;
+    text-shadow: 0 0 10px rgba(168, 85, 247, 0.6);
+}
+
+h2 {
+    font-size: 1.5rem;
+    color: #f43f5e;
+    margin-top: 2rem;
+}
+
+
+/* Inputs & select */
+
+input,
+select {
+    padding: 0.7rem 1rem;
+    border-radius: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.08);
+    color: #fff;
+    margin: 0.5rem 0.3rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+input::placeholder,
+select option {
+    color: rgba(255, 255, 255, 0.6);
+}
+
+input:focus,
+select:focus {
+    border-color: #a855f7;
+    box-shadow: 0 0 8px rgba(168, 85, 247, 0.8);
+}
+
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 1.5rem;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+table thead {
+    background: rgba(147, 51, 234, 0.8);
+    color: #fff;
+}
+
+table th,
+table td {
+    padding: 0.9rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transition: 0.3s;
+}
+
+
+/* Bouton logout */
+
+.logout-btn {
+    position: absolute;
+    top: 1.5rem;
+    right: 2rem;
+    background: linear-gradient(135deg, #f43f5e, #9333ea);
+    color: #fff;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 1rem;
+    cursor: pointer;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(244, 63, 94, 0.4);
+    transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+    transform: scale(1.05) translateY(-2px);
+    background: linear-gradient(135deg, #9333ea, #f43f5e);
+    box-shadow: 0 6px 20px rgba(168, 85, 247, 0.6);
+}
+
+
+/* Animations */
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* Responsive */
+
+@media (max-width: 900px) {
+    input,
+    select {
+        width: 95%;
+    }
+    table th,
+    table td {
+        padding: 0.5rem;
+        font-size: 0.9rem;
+    }
+    .logout-btn {
+        top: 1rem;
+        right: 1rem;
+        padding: 0.6rem 1.2rem;
+    }
+}

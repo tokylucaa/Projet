@@ -1,0 +1,103 @@
+ body {
+     margin: 0;
+     font-family: Arial, sans-serif;
+     background-color: #fff;
+     color: #333;
+     background: linear-gradient(135deg, #4b020f);
+ }
+ 
+ .container {
+     max-width: 600px;
+     margin: 40px auto;
+     padding: 20px;
+     border: 1px solid #ddd;
+     border-radius: 10px;
+     background: #dad2d3;
+ }
+ 
+ h1,
+ h2 {
+     color: #9c0a26;
+     text-align: center;
+ }
+ 
+ form input,
+ form select,
+ form button,
+ input[type="text"] {
+     width: 100%;
+     padding: 10px;
+     margin: 10px 0;
+     box-sizing: border-box;
+     border: 1px solid #ccc;
+     border-radius: 5px;
+ }
+ 
+ form button,
+ button {
+     background-color: #4b020f;
+     color: #fff;
+     border: none;
+     cursor: pointer;
+     transition: background 0.3s ease;
+ }
+ 
+ form button:hover,
+ button:hover {
+     background-color: #cfb7bc;
+     color: #9c0a26;
+ }
+ 
+ input:focus,
+ select:focus {
+     outline: none;
+     border-color: #9C0A26;
+     box-shadow: 0 0 5px rgba(156, 10, 38, 0.3);
+ }
+ 
+ table {
+     width: 100%;
+     border-collapse: collapse;
+     margin: 10px 0;
+ }
+ 
+ table,
+ th,
+ td {
+     border: 1px solid #ccc;
+ }
+ 
+ th,
+ td {
+     padding: 10px;
+     text-align: left;
+ }
+ /* Responsive */
+ 
+ @media (max-width: 600px) {
+     .container {
+         margin: 20px;
+         padding: 15px;
+     }
+ }
+ /**
+
+🔖 FICHE D’INSCRIPTION – Cours préparatoires ENI
+
+🔸 Logo AEENI + Logo ENI
+
+🔸 Titre : « Fiche d'inscription - Cours préparatoires ENI »
+
+🔸 Champs à remplir (État civil, Contact, Niveau, Motivation, Série Bacc, Année Bacc...)
+
+🔸 Montant des frais : 60 000 Ar
+
+🔸 Modalité de paiement mobile money
+
+🔸 Instructions pour déposer la fiche
+
+🔸 Footer : AEENI 2025, Contacts
+
+➕ Vous pouvez créer ce PDF avec Word, Canva, ou un éditeur PDF → l’enregistrer sous :
+
+AEENI-frontend/fiche-inscription.pdf */

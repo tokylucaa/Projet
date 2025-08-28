@@ -1,0 +1,152 @@
+/* Font global */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f172a, #1e293b, #3b0764);
+    background-size: 300% 300%;
+    animation: bgShift 12s ease-in-out infinite alternate;
+    overflow: hidden;
+}
+
+
+/* Animation gradient background */
+
+@keyframes bgShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+/* Login container */
+
+.login-container {
+    width: 100%;
+    max-width: 400px;
+    padding: 2rem;
+    perspective: 1000px;
+}
+
+
+/* Login box moderne */
+
+.login-box {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    padding: 2.5rem 2rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.6);
+    text-align: center;
+    color: #fff;
+    transform: rotateY(0deg) scale(1);
+    transition: all 0.5s ease;
+    animation: fadeInUp 1s forwards;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+
+/* Hover rotate + glow */
+
+.login-box:hover {
+    transform: rotateY(6deg) scale(1.03);
+    box-shadow: 0 0 25px rgba(147, 51, 234, 0.8);
+}
+
+
+/* Titre */
+
+.login-box h2 {
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+    font-size: 1.9rem;
+    color: #a855f7;
+    text-shadow: 0 0 8px rgba(168, 85, 247, 0.7);
+}
+
+
+/* Inputs */
+
+.login-box input {
+    width: 100%;
+    padding: 0.9rem 1rem;
+    margin: 0.6rem 0;
+    border-radius: 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    outline: none;
+    font-size: 1rem;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    transition: all 0.3s ease;
+}
+
+
+/* Glow on focus */
+
+.login-box input:focus {
+    box-shadow: 0 0 12px rgba(168, 85, 247, 0.9);
+    transform: scale(1.03);
+    border-color: #a855f7;
+}
+
+
+/* Button */
+
+.login-box button {
+    width: 100%;
+    padding: 0.9rem;
+    margin-top: 1rem;
+    border: none;
+    border-radius: 1rem;
+    background: linear-gradient(135deg, #9333ea, #f43f5e);
+    color: white;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 4px 15px rgba(244, 63, 94, 0.4);
+}
+
+
+/* Hover button */
+
+.login-box button:hover {
+    transform: scale(1.07) translateY(-2px);
+    box-shadow: 0 6px 20px rgba(168, 85, 247, 0.6);
+    background: linear-gradient(135deg, #f43f5e, #9333ea);
+}
+
+
+/* Erreur */
+
+.error {
+    color: #f87171;
+    margin-top: 0.6rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+
+/* Animation fadeInUp */
+
+@keyframes fadeInUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

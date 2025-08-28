@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin - AEENI</title>
+    <link rel="stylesheet" href="./assets/CSS/admin.css">
+    <link rel="stylesheet" href="./assets/CSS/logout.css">
+
+</head>
+
+<body>
+    <h1>Bienvenue Admin AEENI</h1>
+    <button class="logout-btn" onclick="logout()">Se déconnecter</button>
+    <h1>Tableau de bord administrateur</h1>
+    <h2>Liste des étudiants</h2>
+    <input type="text" id="rechercheEtudiantNom" placeholder="🔍 Nom, prénom, tel...">
+    <input type="text" id="rechercheEtudiantID" placeholder="🔍 ID étudiant">
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nom</th>
+                <th>Prénom</th>
+                <th>Date Naiss.</th>
+                <th>Série Bac</th>
+                <th>Date Bac</th>
+                <th>Matricule</th>
+                <th>Centre</th>
+                <th>Adresse</th>
+                <th>Téléphone</th>
+                <th>Email</th>
+            </tr>
+        </thead>
+        <tbody id="tableEtudiants"></tbody>
+    </table>
+    <h2>Paiements</h2>
+    <input type="text" id="recherchePaiement" placeholder="🔍 Référence, opérateur...">
+    <input type="text" id="rechercheIdEtu" placeholder="🔍 ID étudiant">
+    <select id="filtreStatut">
+    <option value="Tous">Tous</option>
+    <option value="En attente">En attente</option>
+    <option value="Confirme">Confirmé</option>
+  </select>
+    <table>
+        <thead>
+            <tr>
+
+                <th>ID Étudiant</th>
+                <th>Nom</th>
+                <th>Prénom</th>
+                <th>Numéro</th>
+                <th>Opérateur</th>
+                <th>Montant</th>
+                <th>Référence</th>
+                <th>Statut</th>
+                <th>Date</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="tablePaiements"></tbody>
+    </table>
+    <script src="./assets/JS/admin.js"></script>
+    <script src="./assets/JS/logout.js"></script>
+</body>
+
+</html>

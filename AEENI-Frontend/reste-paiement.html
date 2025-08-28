@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reste Paiement - AEENI</title>
+    <link rel="stylesheet" href="./assets/CSS/bloblo.css" />
+</head>
+
+<body>
+
+    <header>
+        <h1>TREMPLIN ENI</h1>
+        <nav>
+            <a href="index.html#accueil">Accueil</a>
+            <a href="index.html#cours">Cours</a>
+            <a href="index.html#contact">Contact</a>
+            <a href="inscription.html">S'inscrire</a>
+            <a href="reste-paiement.html">Reste Paiement</a>
+            <a href="login.html" class="user-emoji" title="Se connecter">
+                <span style="font-size: 28px;">👤</span>
+            </a>
+
+        </nav>
+    </header>
+
+    <div class="container">
+        <h1>Continuer le paiement</h1>
+
+        <!-- Recherche par matricule -->
+        <form id="formRechercheMatricule">
+            <label for="matricule_bacc">Matricule Bac</label>
+            <input type="text" id="matricule_bacc" placeholder="Matricule Bac" required />
+            <button type="submit">Rechercher</button>
+        </form>
+
+        <div id="infosEtudiant" style="margin-top: 20px;"></div>
+
+        <!-- Formulaire paiement -->
+        <form id="formPaiement" style="display:none;">
+            <input type="hidden" name="idetu" id="idetu" />
+
+            <label for="numero_transaction">Numéro de téléphone</label>
+            <input type="text" name="numero_transaction" placeholder="Numéro de téléphone" required />
+
+            <label for="operateur">Opérateur</label>
+            <select name="operateur" required>
+            <option value="">Choisir l'opérateur</option>
+            <option value="MVola">MVola</option>
+            <option value="Orange Money">Orange Money</option>
+            <option value="Airtel Money">Airtel Money</option>
+        </select>
+
+            <label for="montant">Montant à payer</label>
+            <input type="number" name="montant" placeholder="Montant à payer" required />
+
+            <label for="reference">Référence / N° Transaction</label>
+            <input type="text" name="reference" placeholder="Référence / N° Transaction" required />
+
+            <button type="submit">Payer</button>
+        </form>
+    </div>
+
+    <footer>
+        <p class="highlight">✨ La clé d’entrée est ici</p>
+        <p><strong>TREMPLIN ENI</strong> – Candidats préparés. Résultats assurés.</p>
+        <p>&copy; 2025 AEENI - Tous droits réservés.</p>
+    </footer>
+
+    <script src="./assets/JS/reste-paiement.js"></script>
+</body>
+
+</html>
